@@ -1,0 +1,16 @@
+<svg width="56.000000" height="56.000000" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<clipPath id="clip109_1783">
+			<rect id="Icon" width="24.000000" height="24.000000" transform="translate(16.000000 16.000000)" fill="white" fill-opacity="0"/>
+		</clipPath>
+	</defs>
+	<rect id="Button" rx="4.000000" width="55.000000" height="55.000000" transform="translate(0.500000 0.500000)" fill="#1A1A1A" fill-opacity="1.000000"/>
+	<rect id="Icon" width="24.000000" height="24.000000" transform="translate(16.000000 16.000000)" fill="#FFFFFF" fill-opacity="0"/>
+	<g clip-path="url(#clip109_1783)">
+		<path id="Vector" d="M40 28C40 21.3726 34.6274 16 28 16C21.3726 16 16 21.3726 16 28C16 33.9895 20.3882 38.9541 26.125 39.8542L26.125 31.4688L23.0781 31.4688L23.0781 28L26.125 28L26.125 25.3562C26.125 22.3486 27.9165 20.6875 30.6575 20.6875C31.97 20.6875 33.3438 20.9219 33.3438 20.9219L33.3438 23.875L31.8306 23.875C30.3401 23.875 29.875 24.8 29.875 25.75L29.875 28L33.2031 28L32.6711 31.4688L29.875 31.4688L29.875 39.8542C35.6118 38.9541 40 33.9895 40 28Z" fill="#FFFFFF" fill-opacity="1.000000" fill-rule="nonzero"/>
+	</g>
+	<rect id="Button" rx="4.000000" width="55.000000" height="55.000000" transform="translate(0.500000 0.500000)" stroke="#262626" stroke-opacity="1.000000" stroke-width="1.000000"/>
+</svg>
